@@ -77,6 +77,8 @@ defaults:
 
 markdown: kramdown
 highlighter: rouge
+kramdown:
+  input: GFM
 timezone: Etc/UTC
 permalink: /:categories/:title/
 
